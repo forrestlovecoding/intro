@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>待办事项应用</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- 3D背景容器 -->
+    <div id="three-container"></div>
+    <div class="container">
+        <!-- 头部区域 -->
+        <header class="header">
+            <h1 class="app-title">待办事项</h1>
+        </header>
+        
+        <!-- 待办添加区域 -->
+        <section class="todo-add">
+            <div class="todo-input-container">
+                <input type="text" id="todoInput" placeholder="输入待办内容..." class="todo-input">
+                <button id="addTodoButton" class="add-button">
+                    <i class="fas fa-plus"></i>
+                    <span>添加</span>
+                </button>
+            </div>
+            <div id="errorMessage" class="error-message"></div>
+        </section>
+        
+        <!-- 待办列表区域 -->
+        <section class="todo-list">
+            <h2 class="section-title">待办清单</h2>
+            <div id="todoItems" class="todo-items">
+                <!-- 待办项将通过JavaScript动态添加 -->
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
